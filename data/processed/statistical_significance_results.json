@@ -1,0 +1,40 @@
+{
+  "player_performance_ols": {
+    "model_r2": 0.183,
+    "significant_features": {
+      "career_avg": 0.0,
+      "avg_team_form_runs": 0.0,
+      "venue_avg_runs": 0.0,
+      "form_sr": 0.036,
+      "opposition_strength": 0.042,
+      "sixes_avg": 0.044
+    },
+    "non_significant_features": {
+      "form_runs": 0.513,
+      "dew_probability": 0.982,
+      "temperature": 0.293,
+      "humidity": 0.86,
+      "balls_faced_avg": 0.68
+    },
+    "conclusion": "Weather features not statistically significant for individual player performance prediction"
+  },
+  "win_probability_weather_test": {
+    "cv_scores_with_weather": [
+      0.7713,
+      0.7748,
+      0.7505,
+      0.7505,
+      0.7525
+    ],
+    "cv_scores_without_weather": [
+      0.7672,
+      0.7789,
+      0.7525,
+      0.7546,
+      0.7485
+    ],
+    "t_statistic": -0.2192,
+    "p_value": 0.8372,
+    "conclusion": "No statistically significant improvement in win probability accuracy from weather features (p > 0.05)"
+  }
+}
