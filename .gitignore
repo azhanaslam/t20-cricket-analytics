@@ -1,1 +1,9 @@
 data/processed/*.csv
+
+# macOS
+.DS_Store
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.env
