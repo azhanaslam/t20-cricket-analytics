@@ -59,8 +59,8 @@ Python, pandas, NumPy, scikit-learn, XGBoost, statsmodels, SciPy, PuLP, Matplotl
 ## Running it
 
 ```bash
-git clone https://github.com/azhanaslam/Masters-Project.git
-cd Masters-Project
+git clone https://github.com/azhanaslam/t20-cricket-analytics.git
+cd t20-cricket-analytics
 pip install -r requirements.txt
 cd notebooks
 jupyter notebook
